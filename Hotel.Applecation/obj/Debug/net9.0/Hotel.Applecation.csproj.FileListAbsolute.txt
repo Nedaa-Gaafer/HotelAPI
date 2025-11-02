@@ -1,0 +1,17 @@
+C:\full stack\labs\MVC\Hotel\Hotel.Applecation\bin\Debug\net9.0\Hotel.Applecation.deps.json
+C:\full stack\labs\MVC\Hotel\Hotel.Applecation\bin\Debug\net9.0\Hotel.Applecation.dll
+C:\full stack\labs\MVC\Hotel\Hotel.Applecation\bin\Debug\net9.0\Hotel.Applecation.pdb
+C:\full stack\labs\MVC\Hotel\Hotel.Applecation\bin\Debug\net9.0\Hotel.Models.dll
+C:\full stack\labs\MVC\Hotel\Hotel.Applecation\bin\Debug\net9.0\Hotel.Models.pdb
+C:\full stack\labs\MVC\Hotel\Hotel.Applecation\obj\Debug\net9.0\Hotel.Applecation.csproj.AssemblyReference.cache
+C:\full stack\labs\MVC\Hotel\Hotel.Applecation\obj\Debug\net9.0\Hotel.Applecation.GeneratedMSBuildEditorConfig.editorconfig
+C:\full stack\labs\MVC\Hotel\Hotel.Applecation\obj\Debug\net9.0\Hotel.Applecation.AssemblyInfoInputs.cache
+C:\full stack\labs\MVC\Hotel\Hotel.Applecation\obj\Debug\net9.0\Hotel.Applecation.AssemblyInfo.cs
+C:\full stack\labs\MVC\Hotel\Hotel.Applecation\obj\Debug\net9.0\Hotel.Applecation.csproj.CoreCompileInputs.cache
+C:\full stack\labs\MVC\Hotel\Hotel.Applecation\obj\Debug\net9.0\Hotel.Ap.B8F055EE.Up2Date
+C:\full stack\labs\MVC\Hotel\Hotel.Applecation\obj\Debug\net9.0\Hotel.Applecation.dll
+C:\full stack\labs\MVC\Hotel\Hotel.Applecation\obj\Debug\net9.0\refint\Hotel.Applecation.dll
+C:\full stack\labs\MVC\Hotel\Hotel.Applecation\obj\Debug\net9.0\Hotel.Applecation.pdb
+C:\full stack\labs\MVC\Hotel\Hotel.Applecation\obj\Debug\net9.0\ref\Hotel.Applecation.dll
+C:\full stack\labs\MVC\Hotel\Hotel.Applecation\bin\Debug\net9.0\Hotel.DTOs.dll
+C:\full stack\labs\MVC\Hotel\Hotel.Applecation\bin\Debug\net9.0\Hotel.DTOs.pdb

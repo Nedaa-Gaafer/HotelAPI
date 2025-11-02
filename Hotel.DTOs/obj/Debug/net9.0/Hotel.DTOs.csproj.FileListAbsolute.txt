@@ -1,0 +1,15 @@
+C:\full stack\labs\MVC\Hotel\Hotel.DTOs\bin\Debug\net9.0\Hotel.DTOs.deps.json
+C:\full stack\labs\MVC\Hotel\Hotel.DTOs\bin\Debug\net9.0\Hotel.DTOs.dll
+C:\full stack\labs\MVC\Hotel\Hotel.DTOs\bin\Debug\net9.0\Hotel.DTOs.pdb
+C:\full stack\labs\MVC\Hotel\Hotel.DTOs\bin\Debug\net9.0\Hotel.Models.dll
+C:\full stack\labs\MVC\Hotel\Hotel.DTOs\bin\Debug\net9.0\Hotel.Models.pdb
+C:\full stack\labs\MVC\Hotel\Hotel.DTOs\obj\Debug\net9.0\Hotel.DTOs.csproj.AssemblyReference.cache
+C:\full stack\labs\MVC\Hotel\Hotel.DTOs\obj\Debug\net9.0\Hotel.DTOs.GeneratedMSBuildEditorConfig.editorconfig
+C:\full stack\labs\MVC\Hotel\Hotel.DTOs\obj\Debug\net9.0\Hotel.DTOs.AssemblyInfoInputs.cache
+C:\full stack\labs\MVC\Hotel\Hotel.DTOs\obj\Debug\net9.0\Hotel.DTOs.AssemblyInfo.cs
+C:\full stack\labs\MVC\Hotel\Hotel.DTOs\obj\Debug\net9.0\Hotel.DTOs.csproj.CoreCompileInputs.cache
+C:\full stack\labs\MVC\Hotel\Hotel.DTOs\obj\Debug\net9.0\Hotel.DTOs.csproj.Up2Date
+C:\full stack\labs\MVC\Hotel\Hotel.DTOs\obj\Debug\net9.0\Hotel.DTOs.dll
+C:\full stack\labs\MVC\Hotel\Hotel.DTOs\obj\Debug\net9.0\refint\Hotel.DTOs.dll
+C:\full stack\labs\MVC\Hotel\Hotel.DTOs\obj\Debug\net9.0\Hotel.DTOs.pdb
+C:\full stack\labs\MVC\Hotel\Hotel.DTOs\obj\Debug\net9.0\ref\Hotel.DTOs.dll

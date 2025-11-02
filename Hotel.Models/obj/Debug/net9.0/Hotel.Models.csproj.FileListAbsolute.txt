@@ -1,0 +1,14 @@
+C:\full stack\labs\MVC\Hotel\Hotel.Models\bin\Debug\net9.0\Hotel.Models.deps.json
+C:\full stack\labs\MVC\Hotel\Hotel.Models\bin\Debug\net9.0\Hotel.Models.runtimeconfig.json
+C:\full stack\labs\MVC\Hotel\Hotel.Models\bin\Debug\net9.0\Hotel.Models.dll
+C:\full stack\labs\MVC\Hotel\Hotel.Models\bin\Debug\net9.0\Hotel.Models.pdb
+C:\full stack\labs\MVC\Hotel\Hotel.Models\obj\Debug\net9.0\Hotel.Models.csproj.AssemblyReference.cache
+C:\full stack\labs\MVC\Hotel\Hotel.Models\obj\Debug\net9.0\Hotel.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\full stack\labs\MVC\Hotel\Hotel.Models\obj\Debug\net9.0\Hotel.Models.AssemblyInfoInputs.cache
+C:\full stack\labs\MVC\Hotel\Hotel.Models\obj\Debug\net9.0\Hotel.Models.AssemblyInfo.cs
+C:\full stack\labs\MVC\Hotel\Hotel.Models\obj\Debug\net9.0\Hotel.Models.csproj.CoreCompileInputs.cache
+C:\full stack\labs\MVC\Hotel\Hotel.Models\obj\Debug\net9.0\Hotel.Models.dll
+C:\full stack\labs\MVC\Hotel\Hotel.Models\obj\Debug\net9.0\refint\Hotel.Models.dll
+C:\full stack\labs\MVC\Hotel\Hotel.Models\obj\Debug\net9.0\Hotel.Models.pdb
+C:\full stack\labs\MVC\Hotel\Hotel.Models\obj\Debug\net9.0\Hotel.Models.genruntimeconfig.cache
+C:\full stack\labs\MVC\Hotel\Hotel.Models\obj\Debug\net9.0\ref\Hotel.Models.dll
